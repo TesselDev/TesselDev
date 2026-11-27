@@ -7,11 +7,11 @@
 Bin pools, range pools and one router on Robinhood Chain.
 
 <p>
-  <a href="https://tessel.family"><img src="https://img.shields.io/badge/Site-tessel.family-f2c14e?style=flat-square&labelColor=100d0b&cacheSeconds=86400" alt="Site"></a>
-  <a href="https://x.com/tesselfamily"><img src="https://img.shields.io/badge/X-tesselfamily-f2c14e?style=flat-square&labelColor=100d0b&cacheSeconds=86400&logo=x&logoColor=white" alt="X"></a>
-  <img src="https://img.shields.io/badge/Robinhood_Chain-4663-f2c14e?style=flat-square&labelColor=100d0b&cacheSeconds=86400" alt="Robinhood Chain 4663">
-  <a href="https://github.com/TesselDev/verify"><img src="https://img.shields.io/badge/bytecode-reproducible-f2c14e?style=flat-square&labelColor=100d0b&cacheSeconds=86400&logo=ethereum&logoColor=white" alt="Reproducible bytecode"></a>
-  <a href="https://github.com/TesselDev/api"><img src="https://img.shields.io/badge/API-public-f2c14e?style=flat-square&labelColor=100d0b&cacheSeconds=86400" alt="Public API"></a>
+  <a href="https://tessel.family"><img src="badges/site.svg" alt="Site"></a>
+  <a href="https://x.com/tesselfamily"><img src="badges/x.svg" alt="X"></a>
+  <img src="badges/chain.svg" alt="Robinhood Chain 4663">
+  <a href="https://github.com/TesselDev/verify"><img src="badges/bytecode.svg" alt="Reproducible bytecode"></a>
+  <a href="https://github.com/TesselDev/api"><img src="badges/api.svg" alt="Public API"></a>
 </p>
 
 </div>
