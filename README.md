@@ -56,7 +56,7 @@ swap down the route with the best output.
 | **TesselCharters** | [`0x80b023da132cefB5C035674C6AF478F7c841200D`](https://robinhoodchain.blockscout.com/address/0x80b023da132cefB5C035674C6AF478F7c841200D) | Limits for LP agents (coming soon in the app) |
 | **TesselCredit** | [`0x62Eb12a0cA2a8fdF9A4d07EEB292e591468df60e`](https://robinhoodchain.blockscout.com/address/0x62Eb12a0cA2a8fdF9A4d07EEB292e591468df60e) | Loans against positions (coming soon in the app) |
 
-Build [contracts](https://github.com/TesselDev/contracts) with its pinned compiler and the seven contracts above match the chain, metadata hash
+Build [tessel-contracts](https://github.com/TesselDev/tessel-contracts) with its pinned compiler and the seven contracts above match the chain, metadata hash
 included. [verify](https://github.com/TesselDev/verify) runs that comparison and checks how they link to each other.
 
 ## Other chains
@@ -91,7 +91,7 @@ Robinhood Chain only.
 
 | Repository | What it holds |
 | --- | --- |
-| [contracts](https://github.com/TesselDev/contracts) | Solidity sources and the Foundry test suite |
+| [tessel-contracts](https://github.com/TesselDev/tessel-contracts) | Solidity sources and the Foundry test suite |
 | [interfaces](https://github.com/TesselDev/interfaces) | ABIs, addresses and TypeScript exports |
 | [api](https://github.com/TesselDev/api) | Reference and examples for the public HTTP API |
 | [docs](https://github.com/TesselDev/docs) | How bins, ranges, fees and the router work |
