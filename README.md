@@ -14,6 +14,10 @@ Bin pools, range pools and one router on Robinhood Chain.
   <a href="https://github.com/TesselDev/api"><img src="badges/api.svg" alt="Public API"></a>
 </p>
 
+<p>
+  <a href="https://heyresearch.xyz/project/tessel?utm_source=badge&utm_medium=readme"><img src="https://heyresearch.xyz/api/badge/tessel" alt="Tessel on HEY Research Lab" width="440"></a>
+</p>
+
 </div>
 
 ---
